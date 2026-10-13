@@ -1,0 +1,17 @@
+# Secrets: never commit
+.env
+*.env
+oauth*.json
+token*.json
+secrets*
+
+# League data and local caches
+config/league*.yaml
+data/
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+.venv/
+*.pyc
